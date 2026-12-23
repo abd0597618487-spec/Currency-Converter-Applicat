@@ -77,19 +77,19 @@
       <SubType>Form</SubType>
     </Compile>
     <None Include=".editorconfig" />
-    <None Include="Data\2026-12-05.json">
+    <None Include="JsonData\2026-12-05.json">
       <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
     </None>
-    <None Include="Data\2026-12-04.json">
+    <None Include="JsonData\2026-12-04.json">
       <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
     </None>
-    <None Include="Data\2026-12-03.json">
+    <None Include="JsonData\2026-12-03.json">
       <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
     </None>
-    <None Include="Data\2026-12-02.json">
+    <None Include="JsonData\2026-12-02.json">
       <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
     </None>
-    <None Include="Data\2026-12-01.json">
+    <None Include="JsonData\2026-12-01.json">
       <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
     </None>
     <None Include="Properties\Settings.settings">

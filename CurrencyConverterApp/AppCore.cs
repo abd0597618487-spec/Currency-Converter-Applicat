@@ -107,9 +107,9 @@ namespace CurrencyConverterApp
         {
             string[] folders =
             {
-                Path.Combine(AppDomain.CurrentDomain.BaseDirectory, "Data"),
-                Path.Combine(AppDomain.CurrentDomain.BaseDirectory, "..", "..", "Data"),
-                "Data"
+                Path.Combine(AppDomain.CurrentDomain.BaseDirectory, "JsonData"),
+                Path.Combine(AppDomain.CurrentDomain.BaseDirectory, "..", "..", "JsonData"),
+                "JsonData"
             };
 
             foreach (string folder in folders)
